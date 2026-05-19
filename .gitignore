@@ -1,0 +1,34 @@
+# Compiled executables
+pdc_server
+pdc_server_debug
+
+# Object files
+*.o
+*.obj
+
+# Dependency files
+*.d
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug and profiling
+*.gch
+*.pch
+gmon.out
+*.prof
+
+# Temporary files
+*.tmp
+*.log
