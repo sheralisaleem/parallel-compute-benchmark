@@ -1,0 +1,29 @@
+# PDC Project - System Dependencies and Build Requirements
+
+## Build Tools
+gcc >= 9.0
+make >= 4.0
+
+## System Libraries (Linux/Ubuntu/Debian)
+# Install with: sudo apt-get install <package>
+build-essential
+libpthread-stubs0-dev
+libomp-dev
+
+## Development Tools (Optional)
+gdb          # For debugging
+valgrind     # For memory profiling
+cmake >= 3.10
+
+## Runtime Requirements
+- POSIX-compliant operating system (Linux, macOS, BSD)
+- C standard library (libc)
+- POSIX Threads (pthreads)
+- OpenMP runtime
+
+## Python (Optional - for automation scripts)
+python3 >= 3.8
+
+## Documentation
+# Doxygen (optional, for generating code documentation)
+doxygen >= 1.9.0
