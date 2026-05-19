@@ -86,7 +86,6 @@ pdc_project/
 - Configuration panel for workload sizing
 - Live console output simulation
 
-
 ## �🔧 Requirements
 
 ### System Requirements
