@@ -86,15 +86,6 @@ pdc_project/
 - Configuration panel for workload sizing
 - Live console output simulation
 
----
-
-## � Demo
-
-![PDC Dashboard Demo](assets/demo.png)
-
-*Interactive dashboard showing real-time performance metrics across parallel computing paradigms*
-
----
 
 ## �🔧 Requirements
 
