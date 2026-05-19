@@ -43,6 +43,14 @@ The project includes a **REST API backend** (C with HTTP server) and an **intera
 
 ---
 
+## 📸 Demo
+
+![PDC Dashboard Demo](assets/demo.png)
+
+*Interactive dashboard showing real-time performance metrics across parallel computing paradigms*
+
+---
+
 ## 🏗️ Architecture
 
 ### Project Structure
@@ -80,7 +88,15 @@ pdc_project/
 
 ---
 
-## 🔧 Requirements
+## � Demo
+
+![PDC Dashboard Demo](assets/demo.png)
+
+*Interactive dashboard showing real-time performance metrics across parallel computing paradigms*
+
+---
+
+## �🔧 Requirements
 
 ### System Requirements
 
