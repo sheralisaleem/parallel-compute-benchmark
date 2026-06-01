@@ -382,7 +382,7 @@ Feel free to submit pull requests for bug fixes, optimizations, or new features!
 ##  Author
 
 **Sher Ali Saleem** — [GitHub](https://github.com/sheralisaleem)
-
+**Syed Khesham Ali Raza** - [Github](https://github.com/kheshamsyed05)
 ---
 
 
